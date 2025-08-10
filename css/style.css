@@ -7,23 +7,24 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
     min-height: 100vh;
-    color: #333;
+    color: #2c3e50;
 }
 
 /* ===== NAVBAR ===== */
 .navbar {
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(10px);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
     padding: 1rem 2rem;
     margin-bottom: 2rem;
-    border-radius: 10px;
+    border-radius: 16px;
     margin: 1rem;
     position: sticky;
     top: 1rem;
     z-index: 100;
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .nav-content {
@@ -43,24 +44,30 @@ body {
 .nav-brand {
     font-size: 1.5rem;
     font-weight: bold;
-    color: #667eea;
+    color: #2c3e50;
     text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nav-brand:hover {
+    color: #3498db;
 }
 
 .nav-home {
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    color: #667eea;
+    color: #2c3e50;
     text-decoration: none;
     font-weight: 500;
     padding: 0.5rem 1rem;
-    border-radius: 8px;
+    border-radius: 12px;
     transition: all 0.3s ease;
 }
 
 .nav-home:hover {
-    background: rgba(102, 126, 234, 0.1);
+    background: rgba(52, 152, 219, 0.1);
+    color: #3498db;
     transform: translateY(-1px);
 }
 
@@ -72,7 +79,7 @@ body {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: #667eea;
+    background: #3498db;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -80,11 +87,13 @@ body {
     cursor: pointer;
     transition: all 0.3s ease;
     border: 2px solid transparent;
+    box-shadow: 0 2px 10px rgba(52, 152, 219, 0.2);
 }
 
 .user-icon:hover {
-    border-color: #764ba2;
+    border-color: #2c3e50;
     transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
 }
 
 .user-icon img {
